@@ -1,7 +1,9 @@
 # Heading1
 |oszlop1|oszlop2|oszlop3|
 ---|---|---
-|2sor oszlop1|2sor oszlop2|2sor oszlop3| 
+|2sor oszlop1|2sor oszlop2|2sor oszlop3|
+|3sor oszlop1|3sor oszlop2|3sor oszlop3|
+
 ## Heading2
 ### Heading3
 
